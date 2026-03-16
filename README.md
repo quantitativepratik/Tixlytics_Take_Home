@@ -42,7 +42,7 @@ Odd-lots (singles and 3-packs) carry massive liquidity penalties in the live eve
 ## Quick Start
 
 1. Ensure Rust and Cargo are installed.
-2. Place your market data payload in the root directory and name it `events.json`.
+2. Place market data payload in the root directory `events.json`.
 3. Run the execution engine:
    ```bash
    cargo run
